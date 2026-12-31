@@ -2,19 +2,22 @@
 
 ## v0.2 (2026-12-31)
 
-All 31 rows of v0.1 re-checked on 2026-12-31. Each row's sources now end with a "Re-checked 2026-12-31" line: the result, the searches run, and the pages that could not be read. 36 rows.
+All 31 rows of v0.1 re-checked on 2026-12-31. Each row's sources now end with a "Re-checked 2026-12-31" line: the result, the searches run, and the pages that could not be read. 44 rows.
 
-New rows (5):
+Scope widened: research prototypes of post-quantum signers on hardware, and server TEEs (recorded by the signature of their attestation), are now rows.
+
+New rows (13):
 
 - SEALSQ Quantum Shield QS7001 (VaultIC409 noted): hardware support for ML-DSA and ML-KEM per the vendor; evaluation and development kits; volume production not stated.
+- NXP NSN4XX2M0 Series secure element: hardware accelerators for post-quantum operations stated in the vendor's security target; no algorithm named.
 - Tropic Square TROPIC01: nothing post-quantum; a future chip announced, no date.
 - Tangem Wallet (card): announced, no date; the post-quantum signature is computed in the phone app, not in the card.
 - Freedom Factory PQ1: announced, pre-sale, vendor date Spring 2027; not shipped.
+- Krux: nothing public from the project; a contributor's measurements on the K210 recorded as secondary.
 - AWS CloudHSM: ML-DSA from Client SDK 5.18.0 (2026-08-18).
+- In the new file `devices/prototypes-and-server-tees.md`: eth-hw-signer, tz-eth-signer and Zirah (research prototypes); AMD SEV-SNP, Intel TDX and SGX, AWS Nitro Enclaves (attestation signature: classical in all three, nothing public on post-quantum).
 
-New file:
-
-- `devices/research-prototypes-and-context.md`: items that are not rows. Signers on general-purpose chips (eth-hw-signer, tz-eth-signer, Zirah), measurements that are not releases (a Krux contributor's work on the K210, a Trezor developer's estimate for an unnamed model), a secure element named only in a certificate (NXP NSN4XX2M0), and the attestation signature of server TEEs (AMD, Intel, AWS Nitro).
+A Trezor developer's estimate for an unnamed next model is a dated secondary note under the Trezor rows, not a row.
 
 Cells changed by something dated after the first check (2026-12-14):
 
