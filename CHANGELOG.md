@@ -21,7 +21,7 @@ A Trezor developer's estimate for an unnamed next model is a dated secondary not
 
 Cells changed by something dated after the first check (2026-12-14):
 
-- Foundation Passport Prime: vendor research apps and measurements for hash-based transaction signing (2026-12-16, 2026-12-18); not a release. Replaces a secondary source.
+- Foundation Passport Prime: vendor research apps and measurements for hash-based transaction signing (2026-12-16, 2026-12-18); not a release. Replaces a secondary source. The benchmark's repository (`Foundation-Devices/shrincs-signer`) is now the source for the 4.65 s figure; the vendor calls it "not a production rollback-resistant signer".
 - Espressif ESP32: `esp-pqc` builds ML-DSA-44/65/87 and ML-KEM-512/768/1024 by default (2026-12-21); still evaluation only, no release.
 - AWS KMS: ML-DSA data key pairs (2026-12-22); these are used outside AWS KMS.
 - Raspberry Pi RP2040: new datasheet build (2026-12-17); still no post-quantum text.
